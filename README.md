@@ -21,6 +21,8 @@ Exchange, SCCM, Intune, DHCP, TCP/IP).
   Terraform on AWS lab work, init to destroy, with correct credential practice.
 - [msc-computer-science-uel](https://github.com/mohammedfarhaanbaig-sudo/msc-computer-science-uel):
   MSc Computer Science coursework at the University of East London: cloud computing, AI and machine vision, big data analytics.
+- [python-practice](https://github.com/mohammedfarhaanbaig-sudo/python-practice):
+  basic Python practice: fundamentals, file handling and a small log parser.
 
 ## Skills
 
