@@ -19,6 +19,8 @@ Exchange, SCCM, Intune, DHCP, TCP/IP).
   hands-on Docker labs and a 3-node kubeadm Kubernetes cluster built on AWS EC2.
 - [terraform-aws-labs](https://github.com/mohammedfarhaanbaig-sudo/terraform-aws-labs):
   Terraform on AWS lab work, init to destroy, with correct credential practice.
+- [msc-computer-science-uel](https://github.com/mohammedfarhaanbaig-sudo/msc-computer-science-uel):
+  MSc Computer Science coursework at the University of East London: cloud computing, AI and machine vision, big data analytics.
 
 ## Skills
 
