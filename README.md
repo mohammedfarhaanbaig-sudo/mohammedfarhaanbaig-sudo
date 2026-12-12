@@ -2,7 +2,7 @@
 
 Cloud Operations and IT Support Engineer based in Dammam, Saudi Arabia.
 AWS Certified Solutions Architect – Associate. MSc Computer Science,
-University of East London (Pass with Merit).
+University of East London.
 
 Four years across cloud operations, release support and second-line IT
 support: AWS operations and monitoring (IAM, CloudWatch, Security Hub,
